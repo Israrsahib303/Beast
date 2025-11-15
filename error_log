@@ -1,0 +1,27 @@
+[11-Nov-2025 18:12:02 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:12:02 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:12:02 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:12:02 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:12:02 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:12:02 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:20:06 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:20:06 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:20:06 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:20:06 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:20:06 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:20:06 Asia/Karachi] PHP Notice:  Undefined index: base_price_month in /home/israrlia/test.israrliaqat.shop/user/index.php on line 284
+[11-Nov-2025 18:27:58 Asia/Karachi] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/israrlia/test.israrliaqat.shop/user/_nav.php:27) in /home/israrlia/test.israrliaqat.shop/includes/helpers.php on line 40
+[11-Nov-2025 18:28:06 Asia/Karachi] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/israrlia/test.israrliaqat.shop/user/_nav.php:27) in /home/israrlia/test.israrliaqat.shop/includes/helpers.php on line 40
+[11-Nov-2025 18:28:13 Asia/Karachi] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/israrlia/test.israrliaqat.shop/user/_nav.php:27) in /home/israrlia/test.israrliaqat.shop/includes/helpers.php on line 40
+[11-Nov-2025 18:49:15 Asia/Karachi] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/israrlia/test.israrliaqat.shop/user/_nav.php:27) in /home/israrlia/test.israrliaqat.shop/includes/helpers.php on line 40
+[11-Nov-2025 20:55:19 Asia/Karachi] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/israrlia/test.israrliaqat.shop/user/_nav.php:27) in /home/israrlia/test.israrliaqat.shop/includes/helpers.php on line 40
+[13-Nov-2025 00:11:48 Asia/Karachi] PHP Warning:  require_once(../includes/auth.php): failed to open stream: No such file or directory in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:11:48 Asia/Karachi] PHP Fatal error:  require_once(): Failed opening required '../includes/auth.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:11:50 Asia/Karachi] PHP Warning:  require_once(../includes/auth.php): failed to open stream: No such file or directory in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:11:50 Asia/Karachi] PHP Fatal error:  require_once(): Failed opening required '../includes/auth.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:11:58 Asia/Karachi] PHP Warning:  require_once(../includes/auth.php): failed to open stream: No such file or directory in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:11:58 Asia/Karachi] PHP Fatal error:  require_once(): Failed opening required '../includes/auth.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:13:38 Asia/Karachi] PHP Warning:  require_once(../includes/auth.php): failed to open stream: No such file or directory in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:13:38 Asia/Karachi] PHP Fatal error:  require_once(): Failed opening required '../includes/auth.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:13:40 Asia/Karachi] PHP Warning:  require_once(../includes/auth.php): failed to open stream: No such file or directory in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
+[13-Nov-2025 00:13:40 Asia/Karachi] PHP Fatal error:  require_once(): Failed opening required '../includes/auth.php' (include_path='.:/opt/alt/php74/usr/share/pear') in /home/israrlia/test.israrliaqat.shop/user/smm_order.php on line 5
